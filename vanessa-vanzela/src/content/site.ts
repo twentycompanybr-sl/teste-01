@@ -146,7 +146,7 @@ export const procedures: Procedure[] = [
       'O preenchimento labial é planejado de acordo com as características de cada rosto e com os desejos de cada paciente.',
       pendingDetail,
     ],
-    image: { src: '', alt: 'Preenchimento labial', slot: 'Preenchimento Labial', ratio: 3 / 4 },
+    image: { src: '/img/resultados/caso-06-labios-depois.webp', alt: 'Lábios de paciente após o procedimento', slot: 'Preenchimento Labial', ratio: 3 / 4 },
   },
   {
     id: 'faceon',
@@ -239,7 +239,10 @@ const r = (n: string, cat: ResultCategory, title: string, focus: string): Result
 /** ✎ Confirmar com a Dra. Vanessa a categoria e o nome do procedimento de cada caso. */
 export const results: ResultCase[] = [
   r('caso-02-faceon', 'FaceON', 'Método FaceON', '50% 50%'),
+  r('caso-06-labios', 'Lábios', 'Lábios', '50% 30%'),
   r('caso-01', 'Harmonização Facial', 'Harmonização facial', '50% 46%'),
+  r('caso-08-labios', 'Lábios', 'Lábios', '50% 45%'),
+  r('caso-07', 'Harmonização Facial', 'Harmonização facial', '50% 60%'),
   r('caso-04', 'Lábios', 'Lábios', '50% 30%'),
   r('caso-05', 'Harmonização Facial', 'Harmonização facial · perfil', '50% 62%'),
   r('caso-03', 'Harmonização Facial', 'Harmonização facial', '50% 72%'),
@@ -256,7 +259,7 @@ export const gallery: Img[] = [
   { src: '/img/dra-vanessa-editorial.webp', alt: 'Retrato da Dra. Vanessa Vanzela', slot: 'Retrato', ratio: 1206 / 1484 },
   { src: '', alt: 'Bastidores do atendimento', slot: 'Bastidores', ratio: 4 / 3 },
   { src: '', alt: 'Ambiente da clínica', slot: 'Ambiente', ratio: 1 },
-  { src: '', alt: 'Dra. Vanessa em atendimento', slot: 'Atendimento', ratio: 4 / 3 },
+  { src: '/img/dra-vanessa-estudio.webp', alt: 'Retrato da Dra. Vanessa Vanzela', slot: 'Retrato', ratio: 1206 / 1444 },
   { src: '/img/dra-vanessa-retrato.webp', alt: 'Retrato da Dra. Vanessa Vanzela em estúdio', slot: 'Retrato', ratio: 1206 / 1545 },
 ]
 
@@ -332,7 +335,7 @@ export const testimonials: Testimonial[] = [
 export const clinic = {
   photos: [
     { src: '', alt: 'Recepção da clínica', slot: 'Recepção', ratio: 4 / 5 },
-    { src: '', alt: 'Sala de atendimento', slot: 'Sala de atendimento', ratio: 4 / 5 },
+    { src: '/img/dra-vanessa-atendimento.webp', alt: 'Dra. Vanessa Vanzela em seu consultório', slot: 'Sala de atendimento', ratio: 4 / 5 },
     { src: '', alt: 'Detalhes do ambiente', slot: 'Detalhes do ambiente', ratio: 4 / 5 },
   ] satisfies Img[],
   values: [
