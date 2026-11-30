@@ -36,7 +36,7 @@ export function Results() {
   const current = open !== null ? visible[open] : null
 
   return (
-    <section id="resultados" className="relative bg-ivory py-24 sm:py-32 lg:py-40">
+    <section id="resultados" className="relative bg-sand py-24 sm:py-32 lg:py-40">
       <div className="wrap">
         <SectionHeading
           align="center"

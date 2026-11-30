@@ -42,14 +42,14 @@ export function Hero() {
           </div>
 
           <div className="mt-10 flex animate-[rise_1.1s_var(--ease-lux)_.9s_both] flex-col gap-3 sm:flex-row">
-            <Button href="#sobre" variant="outline">Conheça meu trabalho</Button>
+            <Button href="#resultados" variant="outline">Conheça meu trabalho</Button>
             <Button href={links.whatsapp} icon={<WhatsApp />} arrow={false}>Agendar avaliação</Button>
           </div>
         </div>
       </div>
 
       {/* indicação de rolagem */}
-      <a href="#sobre" aria-label="Rolar para a próxima seção" className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 lg:left-12 lg:flex lg:translate-x-0">
+      <a href="#resultados" aria-label="Rolar para a próxima seção" className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 lg:left-12 lg:flex lg:translate-x-0">
         <span className="text-[0.56rem] font-semibold uppercase tracking-[0.36em] text-taupe [writing-mode:vertical-rl]">Role</span>
         <span className="relative block h-14 w-px overflow-hidden bg-cocoa/10">
           <span className="absolute inset-0 animate-scroll-cue bg-gold" />

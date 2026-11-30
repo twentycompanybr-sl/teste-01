@@ -64,9 +64,9 @@ export const address = {
 
 export const nav = [
   { label: 'Início', href: '#inicio' },
+  { label: 'Resultados', href: '#resultados' },
   { label: 'Sobre', href: '#sobre' },
   { label: 'Procedimentos', href: '#procedimentos' },
-  { label: 'Resultados', href: '#resultados' },
   { label: 'Depoimentos', href: '#depoimentos' },
   { label: 'Localização', href: '#localizacao' },
   { label: 'Contato', href: '#contato' },

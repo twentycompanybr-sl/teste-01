@@ -30,9 +30,9 @@ export default function App() {
       ) : (
         <main id="conteudo">
           <Hero />
+          <Results />
           <About />
           <Procedures />
-          <Results />
           <Methods />
           <Gallery />
           <Testimonials />
