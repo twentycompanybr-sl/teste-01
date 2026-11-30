@@ -1,5 +1,7 @@
 # Rafa Boni Aesthetics — website
 
+No ar em **https://www.rafaboniaesthetics.co.uk** (Vercel; domínio registrado na GoDaddy).
+
 Site estático bilíngue (EN/PT), gerado por um script Node sem dependências.
 
 ```
