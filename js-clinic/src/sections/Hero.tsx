@@ -49,7 +49,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <Link to="/#clinica" aria-label="Rolar para a próxima seção" className="anim-fade absolute bottom-7 left-1/2 flex -translate-x-1/2 flex-col items-center gap-3 text-[0.6rem] tracking-[0.35em] text-sand/60 uppercase" style={{ animationDelay: '1.4s' }}>
+      <Link to="/#resultados" aria-label="Rolar para a próxima seção" className="anim-fade absolute bottom-7 left-1/2 flex -translate-x-1/2 flex-col items-center gap-3 text-[0.6rem] tracking-[0.35em] text-sand/60 uppercase" style={{ animationDelay: '1.4s' }}>
         <span className="relative h-10 w-6 rounded-full border border-sand/30">
           <span className="anim-scrolldot absolute top-2 left-1/2 -ml-[2px] h-[6px] w-[4px] rounded-full bg-gold" />
         </span>
