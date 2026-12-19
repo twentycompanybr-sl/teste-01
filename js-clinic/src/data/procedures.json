@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "harmonizacao-facial",
+    "category": "facial",
+    "name": "Harmonização facial",
+    "seoTitle": "Harmonização facial em BH",
+    "image": "dra-josiane-atendimento",
+    "short": "Um olhar global para o rosto, buscando equilíbrio entre os traços e respeito à sua identidade.",
+    "intro": "A harmonização facial parte de uma análise cuidadosa do rosto como um todo. O objetivo é valorizar as proporções naturais de cada paciente, com planejamento individual e foco em resultados equilibrados."
+  },
+  {
+    "slug": "botox",
+    "category": "facial",
+    "name": "Botox",
+    "seoTitle": "Botox em Belo Horizonte",
+    "image": "resultado-botox-2",
+    "short": "Suavização de linhas de expressão com planejamento individual e foco em naturalidade.",
+    "intro": "A aplicação de toxina botulínica é planejada a partir da avaliação da musculatura e da expressão de cada paciente, sempre buscando um aspecto descansado e natural."
+  },
+  {
+    "slug": "gerenciamento-de-pele",
+    "category": "facial",
+    "name": "Gerenciamento de pele",
+    "seoTitle": "Gerenciamento de pele em BH",
+    "image": "espelho",
+    "short": "Um plano contínuo de cuidados para a saúde e a qualidade da pele ao longo do tempo.",
+    "intro": "O gerenciamento de pele é um acompanhamento personalizado, construído a partir das necessidades da sua pele e revisado ao longo do tempo para manter a saúde e a qualidade do tecido."
+  },
+  {
+    "slug": "gerenciamento-corporal",
+    "category": "facial",
+    "name": "Gerenciamento corporal",
+    "seoTitle": "Gerenciamento corporal em BH",
+    "image": "lounge",
+    "short": "Cuidados estéticos corporais planejados de forma individual, com acompanhamento próximo.",
+    "intro": "O gerenciamento corporal reúne cuidados estéticos para o corpo, organizados em um plano individual e acompanhados de perto ao longo de todo o processo."
+  },
+  {
+    "slug": "clareamento-a-laser",
+    "category": "sorriso",
+    "name": "Clareamento a laser",
+    "seoTitle": "Clareamento dental a laser em Belo Horizonte",
+    "image": "sala-atendimento",
+    "short": "Um sorriso mais claro e luminoso, com avaliação prévia e condução profissional.",
+    "intro": "O clareamento a laser é realizado em consultório, após avaliação da saúde bucal, com acompanhamento profissional em cada etapa."
+  },
+  {
+    "slug": "facetas-em-resina",
+    "category": "sorriso",
+    "name": "Facetas em resina",
+    "seoTitle": "Facetas em resina em BH",
+    "image": "recepcao",
+    "short": "Forma, cor e proporção do sorriso planejadas em harmonia com o seu rosto.",
+    "intro": "As facetas em resina são planejadas considerando forma, cor e proporção dos dentes em relação ao rosto, para um sorriso harmônico e coerente com a sua personalidade."
+  },
+  {
+    "slug": "procedimentos-odontologicos",
+    "category": "sorriso",
+    "name": "Procedimentos odontológicos",
+    "seoTitle": "Dentista em Belo Horizonte",
+    "image": "consultorio",
+    "short": "Cuidado odontológico completo em um ambiente acolhedor e pensado para o seu conforto.",
+    "intro": "Além da estética do sorriso, a JS Clinic realiza procedimentos odontológicos voltados à saúde bucal, em um consultório preparado para receber você com conforto."
+  },
+  {
+    "slug": "implantes",
+    "category": "sorriso",
+    "name": "Implantes",
+    "seoTitle": "Implantes dentários em Belo Horizonte",
+    "image": "dra-josiane-cirurgia-dentista",
+    "short": "Reabilitação do sorriso com planejamento individual, a partir de uma avaliação detalhada.",
+    "intro": "O tratamento com implantes começa com uma avaliação detalhada e um planejamento individual, para devolver função e estética ao sorriso com segurança."
+  }
+]
