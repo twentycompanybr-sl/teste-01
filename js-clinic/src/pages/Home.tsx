@@ -21,9 +21,9 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Results />
       <Clinic />
       <Procedures />
-      <Results />
       <Doctor />
       <Experience />
       <Testimonials />

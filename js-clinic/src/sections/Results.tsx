@@ -16,7 +16,7 @@ export default function Results() {
   useReveal([filter])
 
   return (
-    <section id="resultados" className="relative bg-espresso py-24 text-ivory sm:py-32">
+    <section id="resultados" className="relative border-t border-gold/10 bg-espresso py-24 text-ivory sm:py-32">
       <div className="container-lux">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading light eyebrow="Resultados" title={<>A naturalidade está <em className="text-gold">nos detalhes.</em></>} />

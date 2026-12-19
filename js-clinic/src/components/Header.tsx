@@ -6,9 +6,9 @@ import { instagramUrl, whatsappUrl } from '../config/site'
 
 export const NAV = [
   { label: 'Início', to: '/#inicio' },
+  { label: 'Resultados', to: '/#resultados' },
   { label: 'A Clínica', to: '/#clinica' },
   { label: 'Procedimentos', to: '/#procedimentos' },
-  { label: 'Resultados', to: '/#resultados' },
   { label: 'Contato', to: '/#contato' },
 ]
 
